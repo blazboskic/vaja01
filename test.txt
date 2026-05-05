@@ -1,2 +1,4 @@
 To je moja prva datoteka. 
 Sprememba v glavni veji. 
+Nova vsebina za nalogo 8
+Popravek za GitHub Issue.
