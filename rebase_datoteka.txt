@@ -1,2 +1,6 @@
 Zacetna vsebina za rebase
+<<<<<<< HEAD
 Sprememba na main veji
+=======
+Sprememba na rebase veji
+>>>>>>> adce7b0 (Sprememba na rebase veji)
